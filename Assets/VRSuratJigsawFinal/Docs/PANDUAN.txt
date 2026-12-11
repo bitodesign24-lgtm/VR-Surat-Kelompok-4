@@ -1,0 +1,36 @@
+VR-SURAT | SCENE 8 PUZZLE JIGSAW FINAL | UNITY 6
+================================================
+
+Isi:
+- 1 scene baru Scene08_Puzzle_Jigsaw_Final (dibuat otomatis oleh Unity Editor)
+- UI Canvas World Space tertata, dapat diedit di Hierarchy
+- Mudah: 4 potongan jigsaw asli, tanpa kecohan (Surat 01)
+- Sedang: 6 potongan jigsaw + 2 kecohan (Surat 05)
+- Sulit: 8 potongan jigsaw + 4 kecohan (Surat 02)
+- Sistem pilih lalu klik slot / drag & drop / snap / skor / timer
+- Tombol preview surat, ulangi, kembali ke level, selesai
+- Backup otomatis ketika mengganti scene lama
+
+Cara memasang:
+1. Tutup Play Mode dan simpan project Unity.
+2. Ekstrak seluruh ZIP, lalu jalankan PASANG_JIGSAW_FINAL.bat.
+   Pilih folder utama proyek Unity yang ada Assets, Packages, ProjectSettings.
+3. Buka Unity, tunggu import hingga selesai.
+4. Menu atas: VR-SURAT > 32 - BUAT Scene 8 JIGSAW FINAL (3 LEVEL).
+5. Tekan Play. Tes level MUDAH, SEDANG, SULIT.
+6. Jika sesuai, menu: VR-SURAT > 33 - AKTIFKAN Jigsaw sebagai Scene 8 (BACKUP).
+   Langkah 6 mengganti nama scene baru ke Scene08_Puzzle untuk tombol dari Scene 3,
+   sekaligus mencadangkan Scene 8 lama. Jangan lakukan sebelum menguji.
+
+Catatan teknis:
+- Paket ini bukan proyek Unity penuh. Diperuntukkan proyek VR-SURAT Unity 6 yang
+  sudah memiliki Assets/VRSurat/Scenes/Scene08_Puzzle.unity.
+- Tidak menghapus Scene 1/2/3/4/7/9.
+- File surat berasal dari aset surat yang pernah dikemas untuk proyek VR-SURAT.
+- Interaksi mouse menggunakan sistem UI Unity. Interaksi ray VR memerlukan
+  EventSystem XRUIInputModule serta interactor controller dengan UI Interaction/UI Press.
+- Editor builder membuat .unity di proyekmu; file .unity tidak dibundel mentah,
+  karena builder menyalin XR Rig dan ruangan yang ada di proyekmu.
+- Jika menu 32 tak muncul, cek Console merah dan pastikan folder
+  Assets/VRSuratJigsawFinal/Editor berisi VRSuratJigsawSceneBuilder.cs.
+- PREVIEW_DESAIN_JIGSAW.png hanya ilustrasi layout, bukan screenshot dari Unity.

@@ -1,0 +1,14 @@
+CHECKLIST TEST SCENE 3
+[ ] Console Unity 0 error merah.
+[ ] Ada Scene01_MainMenu.unity + Scene02_PilihGame.unity + Scene03_PilihLevel.unity di Assets/VRSurat/Scenes.
+[ ] Scene03 bisa dibuka tanpa menekan Play, dengan banyak objek di Hierarchy.
+[ ] Dari Scene1 > Mulai Game > Scene2.
+[ ] Pada Scene2 pilih Sorter -> panel informasi -> klik LANJUT PILIH LEVEL -> Scene3.
+[ ] Pada Scene3 klik Mudah -> ringkasan 3 kategori / 5 surat.
+[ ] Klik Pilih Level Lagi -> Sedang -> ringkasan 5 kategori / 7 surat.
+[ ] Pilih Level Lagi -> Sulit -> ringkasan 8 kategori / 10 surat.
+[ ] Klik Mulai Level -> informasi gameplay belum dibuat (sesuai batasan).
+[ ] Klik Kembali ke Scene2 -> pilih Puzzle -> klik LANJUT PILIH LEVEL -> tag MODE PUZZLE pada Scene3.
+[ ] Setelah mematikan Play, tetap bisa edit Transform objek di Hierarchy.
+
+PERINGATAN: Jangan menjalankan ulang generator Scene1/Scene2 setelah mengedit objek secara manual.

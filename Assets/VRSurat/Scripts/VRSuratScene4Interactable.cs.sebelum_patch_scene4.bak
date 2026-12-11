@@ -1,0 +1,36 @@
+using UnityEngine;
+
+/// <summary>
+/// Target interaksi berupa Quad 3D + BoxCollider. Komponen ini tetap dapat
+/// dipilih/diedit melalui Hierarchy. Press() dapat dipanggil oleh interactor VR
+/// setelah XR diintegrasikan; pada desktop dipanggil oleh controller mouse.
+/// </summary>
+[DisallowMultipleComponent]
+public sealed class VRSuratScene4Interactable : MonoBehaviour
+{
+    public enum TargetType { Document, Category, BackToLevel, Retry, BackToHome }
+
+    public TargetType type = TargetType.Document;
+    public int categoryId;
+    public VRSuratScene4Controller controller;
+
+    private Vector3 startScale;
+
+    private void Awake() { startScale = transform.localScale; }
+    public void CaptureScale() { startScale = transform.localScale; }
+    public void Highlight(bool on)
+    {
+        if (startScale == Vector3.zero) startScale = transform.localScale;
+        // Pengecualian: dokumen aktif yang sedang di-drag dikelola oleh controller.
+        transform.localScale = startScale * (on ? 1.035f : 1f);
+    }
+    private void OnDisable()
+    {
+        if (startScale != Vector3.zero) transform.localScale = startScale;
+    }
+    public void Press()
+    {
+        if (controller != null && isActiveAndEnabled && gameObject.activeInHierarchy)
+            controller.Press(this);
+    }
+}

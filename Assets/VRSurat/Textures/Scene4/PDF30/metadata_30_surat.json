@@ -1,0 +1,220 @@
+{
+  "source": "30_Surat_Masuk_Berbagai_Jenis_PT(1).pdf",
+  "warning": "Kategori gameplay merupakan kelompok pedagogis yang ditetapkan untuk 3/5/8 kotak, bukan label jenis surat asli dari PDF.",
+  "categories": [
+    [
+      "UNDANGAN & KEGIATAN",
+      "Rapat / Pelatihan"
+    ],
+    [
+      "PERMOHONAN & PERMINTAAN",
+      "Kerja sama / Data / Audiensi"
+    ],
+    [
+      "KEPUTUSAN & PENUGASAN",
+      "SK / Tugas / Perintah / Peringatan"
+    ],
+    [
+      "NIAGA & TRANSAKSI",
+      "Penawaran / Pesanan / Tagihan"
+    ],
+    [
+      "PEMBERITAHUAN & EDARAN",
+      "Informasi / Perubahan / Pembatalan"
+    ],
+    [
+      "KONFIRMASI & WEWENANG",
+      "Kuasa / Persetujuan / Izin"
+    ],
+    [
+      "PENGADUAN & TANGGAPAN",
+      "Keluhan / Klarifikasi / Respons"
+    ],
+    [
+      "DINAS & DUKUNGAN FORMAL",
+      "Rekomendasi / Keterangan / Apresiasi"
+    ]
+  ],
+  "surat": [
+    {
+      "number": 1,
+      "jenis_asli": "Surat Dinas",
+      "kategori_game": 7,
+      "file": "Surat_01.png"
+    },
+    {
+      "number": 2,
+      "jenis_asli": "Surat Undangan Rapat",
+      "kategori_game": 0,
+      "file": "Surat_02.png"
+    },
+    {
+      "number": 3,
+      "jenis_asli": "Surat Permohonan Kerja Sama",
+      "kategori_game": 1,
+      "file": "Surat_03.png"
+    },
+    {
+      "number": 4,
+      "jenis_asli": "Surat Keputusan (SK)",
+      "kategori_game": 2,
+      "file": "Surat_04.png"
+    },
+    {
+      "number": 5,
+      "jenis_asli": "Surat Kuasa",
+      "kategori_game": 5,
+      "file": "Surat_05.png"
+    },
+    {
+      "number": 6,
+      "jenis_asli": "Surat Pengantar",
+      "kategori_game": 3,
+      "file": "Surat_06.png"
+    },
+    {
+      "number": 7,
+      "jenis_asli": "Surat Perintah Kerja",
+      "kategori_game": 2,
+      "file": "Surat_07.png"
+    },
+    {
+      "number": 8,
+      "jenis_asli": "Surat Tugas",
+      "kategori_game": 2,
+      "file": "Surat_08.png"
+    },
+    {
+      "number": 9,
+      "jenis_asli": "Surat Penawaran Barang",
+      "kategori_game": 3,
+      "file": "Surat_09.png"
+    },
+    {
+      "number": 10,
+      "jenis_asli": "Surat Pesanan Barang",
+      "kategori_game": 3,
+      "file": "Surat_10.png"
+    },
+    {
+      "number": 11,
+      "jenis_asli": "Surat Pemberitahuan",
+      "kategori_game": 4,
+      "file": "Surat_11.png"
+    },
+    {
+      "number": 12,
+      "jenis_asli": "Surat Permintaan Data",
+      "kategori_game": 1,
+      "file": "Surat_12.png"
+    },
+    {
+      "number": 13,
+      "jenis_asli": "Surat Konfirmasi",
+      "kategori_game": 5,
+      "file": "Surat_13.png"
+    },
+    {
+      "number": 14,
+      "jenis_asli": "Surat Klarifikasi",
+      "kategori_game": 6,
+      "file": "Surat_14.png"
+    },
+    {
+      "number": 15,
+      "jenis_asli": "Surat Pengaduan",
+      "kategori_game": 6,
+      "file": "Surat_15.png"
+    },
+    {
+      "number": 16,
+      "jenis_asli": "Surat Tanggapan Pengaduan",
+      "kategori_game": 6,
+      "file": "Surat_16.png"
+    },
+    {
+      "number": 17,
+      "jenis_asli": "Surat Penagihan",
+      "kategori_game": 3,
+      "file": "Surat_17.png"
+    },
+    {
+      "number": 18,
+      "jenis_asli": "Surat Permohonan Pembayaran",
+      "kategori_game": 1,
+      "file": "Surat_18.png"
+    },
+    {
+      "number": 19,
+      "jenis_asli": "Surat Perjanjian Kerja Sama",
+      "kategori_game": 3,
+      "file": "Surat_19.png"
+    },
+    {
+      "number": 20,
+      "jenis_asli": "Surat Rekomendasi",
+      "kategori_game": 7,
+      "file": "Surat_20.png"
+    },
+    {
+      "number": 21,
+      "jenis_asli": "Surat Keterangan",
+      "kategori_game": 7,
+      "file": "Surat_21.png"
+    },
+    {
+      "number": 22,
+      "jenis_asli": "Surat Edaran",
+      "kategori_game": 4,
+      "file": "Surat_22.png"
+    },
+    {
+      "number": 23,
+      "jenis_asli": "Surat Peringatan",
+      "kategori_game": 2,
+      "file": "Surat_23.png"
+    },
+    {
+      "number": 24,
+      "jenis_asli": "Surat Apresiasi",
+      "kategori_game": 7,
+      "file": "Surat_24.png"
+    },
+    {
+      "number": 25,
+      "jenis_asli": "Surat Undangan Pelatihan",
+      "kategori_game": 0,
+      "file": "Surat_25.png"
+    },
+    {
+      "number": 26,
+      "jenis_asli": "Surat Pengumuman",
+      "kategori_game": 4,
+      "file": "Surat_26.png"
+    },
+    {
+      "number": 27,
+      "jenis_asli": "Surat Pemberian Izin",
+      "kategori_game": 5,
+      "file": "Surat_27.png"
+    },
+    {
+      "number": 28,
+      "jenis_asli": "Surat Pembatalan",
+      "kategori_game": 4,
+      "file": "Surat_28.png"
+    },
+    {
+      "number": 29,
+      "jenis_asli": "Surat Permohonan Audiensi",
+      "kategori_game": 1,
+      "file": "Surat_29.png"
+    },
+    {
+      "number": 30,
+      "jenis_asli": "Surat Pribadi Formal",
+      "kategori_game": 7,
+      "file": "Surat_30.png"
+    }
+  ]
+}
